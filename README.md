@@ -31,3 +31,10 @@ Flutter, Dart, Riverpod, sqflite (SQLite), fl_chart
 
 ## Notes
 No backend or API keys are needed. All data stays on the device.
+
+## Screenshots
+
+![Home](screenshots/home.png)
+![Attendance](screenshots/attendance.png)
+![Students](screenshots/students.png)
+![Records](screenshots/records.png)
