@@ -1,17 +1,33 @@
-# student_attendance
+# Student Attendance Application
 
-A new Flutter project.
+Flutter app for managing students and taking daily attendance (HKBK Task 02).
 
-## Getting Started
+## Features
+- Add, edit and delete students (validation, duplicate roll number check)
+- Mark Present or Absent for any date, plus "mark all"
+- Date-wise attendance records
+- Attendance percentage per student, per day and overall
+- Search by name or roll number, filter by section or "Below 75%"
+- Dashboard with a 7-day chart and a "Needs attention" list
+- Works offline, with local SQLite storage
 
-This project is a starting point for a Flutter application.
+## Tech stack
+Flutter, Dart, Riverpod, sqflite (SQLite), fl_chart
 
-A few resources to get you started if this is your first Flutter project:
+## Setup
+    flutter pub get
+    flutter run
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Structure
+- lib/core: theme and colours
+- lib/models: Student model
+- lib/data: SQLite database
+- lib/providers.dart: Riverpod state
+- lib/screens: Home, Attendance, Students, Records
+- lib/widgets: shared widgets
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Build APK
+    flutter build apk --release
+
+## Notes
+No backend or API keys are needed. All data stays on the device.
